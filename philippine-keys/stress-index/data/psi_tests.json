@@ -1,0 +1,50 @@
+{
+ "core|T1_unrest|raw": [
+  0.72,
+  0.121
+ ],
+ "core|T2_lost|raw": [
+  0.25,
+  0.914
+ ],
+ "core|T3_outsider|raw": [
+  0.95,
+  0.017
+ ],
+ "core|T1_unrest|detrended": [
+  0.9,
+  0.076
+ ],
+ "core|T2_lost|detrended": [
+  0.46,
+  0.619
+ ],
+ "core|T3_outsider|detrended": [
+  0.62,
+  0.333
+ ],
+ "side_anycollege|T1_unrest|raw": [
+  0.51,
+  0.561
+ ],
+ "side_anycollege|T2_lost|raw": [
+  0.33,
+  0.824
+ ],
+ "side_anycollege|T3_outsider|raw": [
+  0.86,
+  0.058
+ ],
+ "side_anycollege|T1_unrest|detrended": [
+  0.91,
+  0.045
+ ],
+ "side_anycollege|T2_lost|detrended": [
+  0.46,
+  0.619
+ ],
+ "side_anycollege|T3_outsider|detrended": [
+  0.57,
+  0.417
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "v2a|ruling side lost": {
+  "raw": [
+   0.44,
+   0.65
+  ],
+  "detrended": [
+   0.0,
+   1.0
+  ],
+  "passed": false
+ },
+ "v2a|outsider won": {
+  "raw": [
+   0.78,
+   0.2
+  ],
+  "detrended": [
+   0.67,
+   0.35
+  ],
+  "passed": false
+ },
+ "v2a|unrest": {
+  "raw": [
+   0.31,
+   0.718
+  ],
+  "detrended": [
+   0.72,
+   0.256
+  ],
+  "passed": false
+ },
+ "v2b|ruling side lost": {
+  "raw": [
+   0.29,
+   0.871
+  ],
+  "detrended": [
+   0.46,
+   0.619
+  ],
+  "passed": false
+ },
+ "v2b|outsider won": {
+  "raw": [
+   0.9,
+   0.033
+  ],
+  "detrended": [
+   0.57,
+   0.417
+  ],
+  "passed": false
+ },
+ "v2b|unrest": {
+  "raw": [
+   0.7,
+   0.182
+  ],
+  "detrended": [
+   0.89,
+   0.076
+  ],
+  "passed": false
+ },
+ "v2b scale4 (sensitivity)|ruling side lost": {
+  "raw": [
+   0.33,
+   0.824
+  ],
+  "detrended": [
+   0.46,
+   0.619
+  ],
+  "passed": false
+ },
+ "v2b scale4 (sensitivity)|outsider won": {
+  "raw": [
+   0.86,
+   0.058
+  ],
+  "detrended": [
+   0.57,
+   0.417
+  ],
+  "passed": false
+ },
+ "v2b scale4 (sensitivity)|unrest": {
+  "raw": [
+   0.7,
+   0.182
+  ],
+  "detrended": [
+   0.89,
+   0.076
+  ],
+  "passed": false
+ }
+}
