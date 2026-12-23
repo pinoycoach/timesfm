@@ -1,0 +1,29 @@
+measure,president,cut,end,start,actual,low,mid,high,verdict,budget_growth
+Life expectancy,Cory Aquino,1985,1991,62.7353,64.6224,62.1574,63.5637,64.4149,better,72.2563
+Life expectancy,Ramos,1991,1997,64.6224,66.9939,63.7191,65.7197,67.3713,as expected,22.208
+Life expectancy,Estrada,1997,2000,66.9939,67.7892,66.7811,67.7361,68.8376,as expected,2.18
+Life expectancy,Arroyo,2000,2009,67.7892,68.6311,67.8686,69.8442,71.1224,as expected,16.1639
+Life expectancy,Noynoy Aquino,2009,2015,68.6311,69.4501,67.6524,68.746,69.6581,as expected,19.3908
+Life expectancy,Duterte,2015,2021,69.4501,66.6755,69.1312,69.7924,70.5637,worse,76.1055
+Life expectancy,Marcos Jr,2021,2023,66.6755,69.8327,61.0901,65.0694,68.2378,better,1.3114
+Child deaths,Cory Aquino,1985,1991,7.19,5.26,4.9688,5.9572,8.0955,as expected,72.2563
+Child deaths,Ramos,1991,1997,5.26,3.99,2.9649,4.2719,6.8241,as expected,22.208
+Child deaths,Estrada,1997,2000,3.99,3.68,3.6297,3.7546,4.8925,as expected,2.18
+Child deaths,Arroyo,2000,2009,3.68,3.01,2.9644,3.2957,6.0455,as expected,16.1639
+Child deaths,Noynoy Aquino,2009,2015,3.01,2.79,2.7955,2.7955,4.1028,better,19.3908
+Child deaths,Duterte,2015,2021,2.79,2.79,2.6616,2.6616,3.5011,as expected,76.1055
+Child deaths,Marcos Jr,2021,2024,2.79,2.65,2.7857,2.7857,3.4214,better,7.449
+Income per person,Cory Aquino,1985,1991,90703.5759,97706.4912,33860.086,74985.94,103983.086,as expected,72.2563
+Income per person,Ramos,1991,1997,97706.4912,106193.4046,82856.914,102502.55,116474.7,as expected,22.208
+Income per person,Estrada,1997,2000,106193.4046,105785.7053,102586.445,110806.85,117082.28,as expected,2.18
+Income per person,Arroyo,2000,2009,105785.7053,133119.3742,92950.14,111905.65,130736.83,better,16.1639
+Income per person,Noynoy Aquino,2009,2015,133119.3742,171646.2549,120658.984,140944.84,159006.77,better,19.3908
+Income per person,Duterte,2015,2021,171646.2549,197666.8395,171909.67,195383.64,214962.66,as expected,76.1055
+Income per person,Marcos Jr,2021,2025,197666.8395,239837.8596,176766.6,202730.03,233310.92,better,7.449
+Real minimum wage,Cory Aquino,1985,1991,3.2134,3.8933,2.9387,3.7152,4.3748,as expected,72.2563
+Real minimum wage,Ramos,1991,1997,3.8933,3.7705,2.7558,3.4008,4.0415,as expected,22.208
+Real minimum wage,Estrada,1997,2000,3.7705,3.8182,3.2791,3.8036,4.3202,as expected,2.18
+Real minimum wage,Arroyo,2000,2009,3.8182,4.2232,3.0137,3.6221,4.2012,better,16.1639
+Real minimum wage,Noynoy Aquino,2009,2015,4.2232,4.3982,3.4327,4.1122,4.6618,as expected,19.3908
+Real minimum wage,Duterte,2015,2021,4.3982,4.1433,3.6639,4.2435,4.583,as expected,76.1055
+Real minimum wage,Marcos Jr,2021,2025,4.1433,4.3781,3.6804,4.1578,4.4186,as expected,7.449
